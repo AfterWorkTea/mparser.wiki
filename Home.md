@@ -1,5 +1,7 @@
 # Welcome to the MParser wiki!
 
+More info is coming soon.
+
 ## Tokens and Grammar
 
 It is recommended to be familiar with XML documents available at [http://www.w3.org/TR/REC-xml](http://www.w3.org/TR/REC-xml).
