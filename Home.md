@@ -1,6 +1,6 @@
-Welcome to the MParser wiki!
+# Welcome to the MParser wiki!
 
-Tokens and Grammar
+## Tokens and Grammar
 
 It is recommended to be familiar with XML documents available at [http://www.w3.org/TR/REC-xml](http://www.w3.org/TR/REC-xml).
 
@@ -59,4 +59,3 @@ Table 2. Escaping special characters.
 Please note, that one of the most important idea about MParser is that every MParser data should be a valid XML.
 
 You might check test examples of valid MParser. 
-
